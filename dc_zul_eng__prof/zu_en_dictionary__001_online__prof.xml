@@ -1,0 +1,893 @@
+<profile when="2018_02_28_14_18_41" xml:id="dictProfile" xml:space="preserve">
+<ip/>
+<addWeight>true</addWeight>
+<autoKeyTranslation>true</autoKeyTranslation>
+<autoSwitchString>{autoSwitchString}</autoSwitchString>
+<autoSave>false</autoSave>
+<autoSwitchString>{autoSwitchString}</autoSwitchString>
+<basexRest>https://vle-curation.acdh.oeaw.ac.at</basexRest>
+<browseInBrowserForm>true</browseInBrowserForm>
+<browseInMainEditor>true</browseInMainEditor>
+<bowseMultipleEntriesInBrowserForm>false</bowseMultipleEntriesInBrowserForm>
+<displayString>/concat(
+(tei:form[1]/tei:orth)[1],
+(tei:quote)[1],
+" [",
+(tei:gramGrp[1]/tei:gram[@type="pos"])[1],
+"]"
+)</displayString>
+<encrypted>false</encrypted>
+<formatXMLData>false</formatXMLData>
+<displayXPaths>[Exclude]:    entry/fs[@type="change"]/f/symbol
+[Exclude]:    cit[@type="example"]/fs[@type="change"]/f/symbol
+[Exclude]:    entry/fs[@type="create"]/f/symbol
+[Exclude]:    entry/sense/gramGrp
+[Exclude]:    entry/sense/cit[@type="translation"][@xml:lang="de"]
+[Exclude]:    entry/sense/ptr[@type="example"]
+[Exclude]:    cit[@type="example"]/fs[@type="create"]/f/symbol
+
+********************************************************************************
+********************************************************************************
+********************************************************************************
+
+ID:                entry/@xml:id {bg=rgb(233,233,233);color=rgb(0,0,160);lb_align=right;lb_bg=rgb(255,255,255);lb_weight=bold;width=200}
+ID:                cit[@type="example"]/@xml:id {bg=rgb(0,0,0);color=rgb(255,255,255);lb_align=right;lb_bg=rgb(153,204,255);width=200;lb_weight=bold}
+Type:              entry/form[@type="multiWordUnit"]/@type {bg=rgb(233,233,233);color=rgb(0,0,160);lb_align=right;lb_bg=rgb(255,255,255);lb_weight=bold;width=200}
+Type:              entry/form[@type="lemma"]/@type {bg=rgb(233,233,233);color=rgb(0,0,160);lb_align=right;lb_bg=rgb(255,255,255);lb_weight=bold;width=200}
+
+Lemma (zu):       entry/form[@type="lemma"]/orth[@xml:lang="zu"] {bg=rgb(255,255,153);color=rgb(0,0,0);lb_align=right;lb_bg=rgb(255,255,153);lb_weight=bold;left=20}
+MWU (zu):         entry/form[@type="multiWordUnit"]/orth[@xml:lang="zu"] {bg=rgb(255,255,153);color=rgb(0,0,0);lb_align=right;lb_bg=rgb(255,255,153);lb_weight=bold;left=20}
+Var (zu):         entry/form[@type="lemmaVariant"]/orth[@xml:lang="zu"] {bg=rgb(233,233,233);color=rgb(0,0,160);lb_align=right;lb_bg=rgb(255,255,255);lb_weight=bold;width=200}
+
+POS:               entry/gramGrp/gram[@type="pos"] {lb_align=right;left=20;width=100;lb_weight=bold}
+Gender:            entry/gramGrp/gram[@type="gender"] {lb_align=right;left=20;width=100;lb_weight=bold}
+Subcat:            entry/gramGrp/gram[@type="subc"] {lb_align=right;left=20;width=100;lb_weight=bold}
+Subj. pref.:       entry/gramGrp/gram[@type="subPref"] {lb_align=right;left=20;width=100;lb_weight=bold}
+
+Root (zu):        entry/gramGrp/gram[@type="root"][@xml:lang="zu"] {lb_align=right;left=20;width=100;lb_weight=bold}
+
+Bibl.:             entry/form[@type="lemma"]/bibl[@type="course"] {bg=rgb(192,255,130);lb_align=right;lb_weight=bold;left=20}
+Bibl.:             entry/form[@type="multiWordUnit"]/bibl[@type="course"] {bg=rgb(192,255,130);lb_align=right;lb_weight=bold;left=20}
+Bibl.:             entry/form[@type="lemma"]/bibl {bg=rgb(192,255,130);lb_align=right;lb_weight=bold;left=20}
+
+
+Infl. (UN.,zu):   entry/form[@ana="#n_unit"][@type="inflected"]/orth[@xml:lang="zu"] {bg=rgb(255,255,153);color=rgb(0,0,0);lb_align=right;lb_bg=rgb(255,255,153);lb_weight=bold;left=20}
+Infl. (Pl.,zu):   entry/form[@ana="#n_pl"][@type="inflected"]/orth[@xml:lang="zu"] {bg=rgb(255,255,153);color=rgb(0,0,0);lb_align=right;lb_bg=rgb(255,255,153);lb_weight=bold;left=20}
+
+Infl. (Pl2.,zu):  entry/form[@ana="#n_diptPl"][@type="inflected"]/orth[@xml:lang="zu"] {bg=rgb(255,255,153);color=rgb(0,0,0);lb_align=right;lb_bg=rgb(255,255,153);lb_weight=bold;left=20}
+Infl. (fem.,zu):  entry/form[@ana="#a_f"][@type="inflected"]/orth[@xml:lang="zu"] {bg=rgb(255,255,153);color=rgb(0,0,0);lb_align=right;lb_bg=rgb(255,255,153);lb_weight=bold;left=20}
+
+Infl. (fem.,zu):  entry/form[@ana="#a_f_dipt"][@type="inflected"]/orth[@xml:lang="zu"] {bg=rgb(255,255,153);color=rgb(0,0,0);lb_align=right;lb_bg=rgb(255,255,153);lb_weight=bold;left=20}
+Infl. (Pres.,zu): entry/form[@ana="#v_pres_sg_p3"][@type="inflected"]/orth[@xml:lang="zu"] {bg=rgb(255,255,153);color=rgb(0,0,0);lb_align=right;lb_bg=rgb(255,255,153);lb_weight=bold;left=20}
+Infl. (VN, zu):   entry/form[@ana="#v_vn"][@type="inflected"]/orth[@xml:lang="zu"] {bg=rgb(255,255,153);color=rgb(0,0,0);lb_align=right;lb_bg=rgb(255,255,153);lb_weight=bold;left=20}
+
+Dom.:              entry/sense/usg[@type="dom"] {lb_align=right;lb_weight=bold;left=20}
+Sense (de):        entry/sense/cit[@type="translation"][@xml:lang="de"]/quote {bg=rgb(135,204,253);lb_align=right;lb_bg=rgb(135,204,253);lb_weight=bold}
+Sense (en):        entry/sense/cit[@type="translation"][@xml:lang="en"]/quote {bg=rgb(223,204,250);lb_align=right;lb_bg=rgb(223,204,250);lb_weight=bold}
+
+Usg.:              entry/sense/cit[@type="translation"][@xml:lang="en"]/usg[@type="hint"] {lb_align=right;lb_weight=bold;left=20}
+Usg.:              entry/sense/cit[@type="translation"][@xml:lang="de"]/usg[@type="hint"] {lb_align=right;lb_weight=bold;left=20}
+Usg.:              entry/sense/usg[@xml:lang="en"] {lb_align=right;lb_weight=bold;left=20}
+
+Arg.:              entry/sense/gramGrp/gram[@type="arguments"][@xml:lang="zu"] {lb_align=right;lb_weight=bold;left=20}
+
+Example ref.:      entry/sense/ptr[@type="example"]/@target {lb_align=right;lb_weight=bold;left=20}
+
+Note:              entry/note[@type="unparsed"] {lb_align=right;lb_weight=bold}
+
+Example (zu):     cit[@type="example"]/quote[@xml:lang="zu"]
+Example (De):      cit[@type="example"]/cit[@type="translation"][@xml:lang="de"]/quote
+Example (Eng):     cit[@type="example"]/cit[@type="translation"][@xml:lang="en"]/quote
+Example (Fr):      cit[@type="example"]/cit[@type="translation"][@xml:lang="fr"]/quote</displayXPaths>
+<doubleNLElements>cit,entry1,form,gramGrp,rating,re,sense,xr</doubleNLElements>
+<editorFonts>Courier New</editorFonts>
+<editorFontsSize>10</editorFontsSize>
+<entrySchema/>
+<entryStyle><xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="http://www.w3.org/1999/xhtml" xmlns:tei="http://www.tei-c.org/ns/1.0" version="1.0">
+   <xsl:output method="html"/>
+   <xsl:variable name="var1" select="concat('#',//entry/@xml:id)"/>
+   <xsl:template match="/">
+      <html>
+         <head>
+            <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+            <!--*************************************************************************-->
+            <!-- STYLE ******************************************************************-->
+            <!--*************************************************************************-->
+
+            <style type="text/css">
+
+               body {
+               <xsl:choose>
+                  <xsl:when test="//fs/f/symbol[@value='released'] | //tei:fs/tei:f/tei:symbol[@value='released']">background: rgb(179,253,157);</xsl:when>
+                  <xsl:otherwise>background: white;</xsl:otherwise>
+               </xsl:choose>
+               font-size:{fontsize};
+               }
+
+               table {
+               border-collapse: collapse;
+               background: white;
+               font-size:{fontsize};
+               }
+
+               td {
+               border: 1px solid black;
+               padding-left: 5px;
+               vertical-align: top;
+               font-size:{fontsize};
+               }
+
+               .dvExamples {
+               border: 1px solid black;
+               background: rgb(210,210,255);
+               }
+
+               .dvGramGrp {
+               border: 1px solid black;
+               background: rgb(210,210,255);
+               }
+
+               .dvUsg {
+               color: green;
+               font-style: italic;
+               }
+
+               .spDef {
+               font-style: italic;
+               color: green;
+               }
+
+               .spProverb {
+               background: rgb(100,200,255);
+               }
+
+               .spMWU {
+               border: 1px solid black;
+               background: rgb(210,110,255);
+               }
+
+               .spSynLabel {
+               border: 1px solid black;
+               background: rgb(210,110,255);
+               }
+
+               .spPron {
+               color:red;
+               font-style:italic;
+               }
+
+               .spTrans {
+               font-style:italic;
+               color: blue;
+               }
+
+               .spTransGerm {
+               font-style: italic;
+               color: grey;
+               }
+
+               .tdHead {
+               font-weight: bold;
+               color: white;
+               background: blue;
+               padding-right: 5px;
+               width: 100px;
+               }
+
+               .tdSenseHead {
+               font-weight: bold;
+               font-style: italic;
+               color: blue;
+               background: rgb(181,213,251);
+               padding-right: 5px;
+               width: 100px;
+               text-align: right;
+               }
+
+               .tdSense {
+               background: rgb(248,234,255);
+               border-style: dotted;
+               }
+
+               .tdSenseInvisible {
+               background: rgb(248,134,255);
+               border-style: dotted;
+               }
+
+            </style>
+
+         </head>
+         <!--*************************************************************************-->
+         <!-- BODY *******************************************************************-->
+         <!--*************************************************************************-->
+         <body>
+
+            <xsl:if test="//note">
+               <span style="color:red">NOTE!!!</span>
+            </xsl:if>
+            <xsl:if test="entry">
+               <xsl:if test="not(entry/gramGrp/gram[@type='pos'])">
+                  <span style="color:red">No POS</span>
+               </xsl:if>
+            </xsl:if>
+            <xsl:if test="not(//gram[@type='stem']) and (//entry) and not(entry/form[@subtype='compound'])">
+               <span style="color:red">No stem</span>
+            </xsl:if>
+            <xsl:if test="tei:entry[gramGrp/gram[.='NP']]/form[@type='multiWordUnit'][not(gramGrp/gram[@type='nomClass'])]">
+               <span style="color:red">nomClass missing (2)</span>
+            </xsl:if>
+            <xsl:if test="//tei:form[@type='lemma'][not(tei:gramGrp/tei:gram[@type='nomClass'])] and (//tei:gram[@type='noun'])">
+               <span style="color:red">nomClass missing (6)</span>
+            </xsl:if>
+            <xsl:if test="//tei:form[@type='lemma'][not(tei:gram[@type='nomClass'])] and (//tei:entry) and (//tei:gram[@type='noun'])">
+               <span style="color:red">nomClass missing (3)</span>
+            </xsl:if>
+            <xsl:if test="//tei:form[@type='inflected'][not(tei:gramGrp/tei:gram[@type='nomClass'])] and (//tei:entry)">
+               <span style="color:red">nomClass missing (4)</span>
+            </xsl:if>
+            <xsl:if test="//tei:form[@type='inflected'][not(tei:gram[@type='nomClass'])] and (//tei:entry) and (//tei:gram[@type='noun'])">
+               <span style="color:red">nomClass missing (5)</span>
+            </xsl:if>
+             <xsl:if test="//sense[not(@xml:id)] | //tei:sense[not(@xml:id)]">
+               <span style="color:red">MISSING @xml:id on sense !!!!</span>
+            </xsl:if>
+            <xsl:if test="//sense[@xml:id=''] | //tei:sense[@xml:id='']">
+               <span style="color:red">MISSING @xml:id on sense !!!!</span>
+            </xsl:if>
+            <xsl:if test="//entry[not(@xml:lang)] | //tei:entry[not(@xml:lang)]">
+               <span style="color:red">MISSING @xml:lang on entry !!!!</span>
+            </xsl:if>
+            <xsl:if test="//entry/sense[@xml:id='']">
+               <span style="color:red">MISSING @xml:id !!!!</span>
+            </xsl:if>
+            <xsl:if test="//gram[@type='noun']">
+               <xsl:if test="//entry/form[(@type='inflected')or(@type='lemma')][not(gram[@type='nomClass'])]">
+                  <span style="color:red">MISSING nomClass</span>
+               </xsl:if>
+            </xsl:if>
+
+            <!--*****************************************************************-->
+            <!-- EXAMPLE SENTENCES **********************************************-->
+            <!--*****************************************************************-->
+
+            <xsl:for-each select="cit | tei:cit">
+               <table width="600px">
+                  <tr>
+                     <td>
+                        <xsl:for-each select="quote | tei:quote">
+                           <xsl:apply-templates select="."/>
+                        </xsl:for-each>
+
+                        <xsl:if test="@subtype='proverb'"> (prov.)</xsl:if>
+                     </td>
+                  </tr>
+
+                  <xsl:for-each select="cit[@type='translation'] | tei:cit[@type='translation']">
+                     <tr>
+                        <td>
+                           <xsl:choose>
+                              <xsl:when test="@xml:lang='de'"><span class="spTransGerm"><xsl:value-of select="quote | tei:quote"/><xsl:if test="usg | tei:usg"> (<xsl:value-of select="usg | tei:usg"/>)</xsl:if></span></xsl:when>
+                              <xsl:when test="@xml:lang='fr'"><span class="spTransFrench"><xsl:value-of select="quote | tei:quote"/><xsl:if test="usg"> (<xsl:value-of select="usg"/>)</xsl:if></span></xsl:when>
+                              <xsl:otherwise><span class="spTrans"><xsl:value-of select="quote | tei:quote"/><xsl:if test="usg | tei:usg"> (<xsl:value-of select="usg | tei:usg"/>)</xsl:if></span></xsl:otherwise>
+                           </xsl:choose>
+                        </td>
+                     </tr>
+                  </xsl:for-each>
+                  <xsl:for-each select="cit[@type='litTranslation' ]">
+                     <tr>
+                        <td>
+                           <i>Lit.: </i>
+                           <xsl:choose>
+                              <xsl:when test="@xml:lang='de'"><span class="spTransGerm"><xsl:value-of select="quote"/><xsl:if test="usg"> (<xsl:value-of select="usg"/>)</xsl:if></span></xsl:when>
+                              <xsl:otherwise><span class="spTrans"><xsl:value-of select="quote"/><xsl:if test="usg"> (<xsl:value-of select="usg"/>)</xsl:if></span></xsl:otherwise>
+                           </xsl:choose>
+                        </td>
+                     </tr>
+                  </xsl:for-each>
+
+               </table>
+            </xsl:for-each>
+
+
+            <xsl:for-each select="entry | tei:entry">
+               <table width="100">
+
+                  <xsl:for-each select="form[@type='lemma'] | form[@type='multiWordUnit'] | tei:form[@type='lemma'] | tei:form[@type='multiWordUnit'] ">
+                     <tr>
+                        <td class="tdHead">Lemma</td>
+                        <td>
+                           <xsl:if test="orth | tei:orth"><xsl:value-of select="orth | tei:orth"/></xsl:if>
+                           <xsl:text> </xsl:text>
+                           <xsl:if test="pron | tei:pron"><span class="spPron"><xsl:value-of select="pron | tei:pron"/><xsl:text> </xsl:text></span></xsl:if>
+                           <xsl:if test="parent::node()/gramGrp/gram[@type='pos'] | parent::node()/tei:gramGrp/tei:gram[@type='pos']">
+                              <span class="gramGrp">[<xsl:value-of select="parent::node()/gramGrp/gram[@type='pos'] | parent::node()/tei:gramGrp/tei:gram[@type='pos']"/>]</span>
+                           </xsl:if>
+
+                        </td>
+                     </tr>
+                  </xsl:for-each>
+
+                  <xsl:if test="//form/form[@type='variant'] | //tei:form/tei:form[@type='variant'] ">
+                      <tr>
+                          <td class="tdHead">Lemma (var.)</td>
+                          <td>
+                              <xsl:for-each select="form/form[@type='variant'] | //tei:form/tei:form[@type='variant'] ">
+                                 <xsl:if test="position()&gt;1"><xsl:text>, </xsl:text></xsl:if>
+                                 <xsl:value-of select="orth | tei:orth"/>
+                                 <xsl:if test="pron | tei:pron"><span class="spPron"><xsl:value-of select="pron | tei:pron"/><xsl:text> </xsl:text></span></xsl:if>
+                              </xsl:for-each>
+                           </td>
+                       </tr>
+                  </xsl:if>
+
+                  <xsl:for-each select="form[@type='stem'] | form[@type='inflected']  | form[@type='derived'] | tei:form[@type='stem'] | tei:form[@type='inflected']  | tei:form[@type='derived'] ">
+                     <tr>
+                        <td class="tdHead">
+                           <xsl:if test="@type='stem'">Stem</xsl:if>
+                           <xsl:if test="@type='inflected'">Infl.</xsl:if>
+                        </td>
+                        <td class="tdTrans">
+                           <xsl:if test="orth | tei:orth"><xsl:value-of select="orth | tei:orth"/></xsl:if>  
+                           <xsl:if test="pron | tei:pron"><span class="spPron"><xsl:value-of select="pron | tei:pron"/><xsl:text> </xsl:text></span></xsl:if>
+                           <xsl:choose>
+                              <xsl:when test="tei:gramGrp/tei:gram='plural'"><span class="gramGrp">[plural]</span></xsl:when>
+                              <xsl:when test="tei:gramGrp/tei:gram='feminine'"><span class="gramGrp">[feminine]</span></xsl:when>
+                              <xsl:otherwise>[<xsl:value-of select="@ana"/>]</xsl:otherwise>
+                           </xsl:choose>
+
+                           <xsl:for-each select="form[@type='variant'] | tei:form[@type='variant']">
+                              <tr>
+                                 <td class="tdHead">   (var.)</td>
+                                 <td>
+                                    <xsl:if test="orth | tei:orth"><span class="trans"><xsl:value-of select="orth"/><xsl:value-of select="tei:orth"/></span></xsl:if>
+                           <xsl:choose>
+                              <xsl:when test="tei:gramGrp/tei:gram='plural'"><span class="gramGrp">[plural]</span></xsl:when>
+                              <xsl:when test="tei:gramGrp/tei:gram='feminine'"><span class="gramGrp">[feminine]</span></xsl:when>
+                              <xsl:otherwise>[<xsl:value-of select="@ana"/>]</xsl:otherwise>
+                                    </xsl:choose>
+                                 </td>
+                              </tr>
+                           </xsl:for-each>
+                        </td>
+                     </tr>
+                  </xsl:for-each>
+
+
+                  <!-- ****************************************** -->
+                  <!-- ****  ETYM S  **************************** -->
+                  <!-- ****************************************** -->
+
+                  <xsl:if test="etym | tei:etym ">
+                     <tr>
+                        <td>Etymology</td>
+                        <td>
+                           <xsl:for-each select="etym | tei:etym ">
+                              <xsl:if test="position()&gt;1"><br/></xsl:if>
+                              ˂ <xsl:value-of select="cit/form/orth | tei:cit/tei:form/tei:orth"/> (<xsl:value-of select="cit/@xml:lang | tei:cit/@xml:lang"/>)
+                           </xsl:for-each>
+                        </td>
+                     </tr>
+                  </xsl:if>
+
+                  <!-- ****************************************** -->
+                  <!-- ****  SENSES  **************************** -->
+                  <!-- ****************************************** -->
+
+                  <xsl:for-each select="sense[not(@rend='hide')] | tei:sense[not(@rend='hide')]">
+                     <tr>
+                        <td xml:space="default"><xsl:choose><xsl:when test="@rend='invisible'"><xsl:attribute name="class">tdSenseInvisible</xsl:attribute></xsl:when><xsl:otherwise><xsl:attribute name="class">tdSenseHead</xsl:attribute></xsl:otherwise></xsl:choose><!-- ************************************ --><!-- ****  ARGUMENTS  ******************* --><!-- ************************************ --><xsl:if test="gramGrp | tei:gramGrp"><div class="dvGramGrp"><xsl:for-each select="gramGrp/gram | tei:gramGrp/tei:gram"><xsl:if test="position()&gt;1">,</xsl:if><xsl:choose><xsl:when test="@type='construction'"><xsl:apply-templates select="oRef|seg"/></xsl:when><xsl:otherwise><xsl:value-of select="."/></xsl:otherwise></xsl:choose></xsl:for-each></div></xsl:if><xsl:if test="usg | tei:usg"><xsl:if test="gramGrp/gram | tei:gramGrp/tei:gram"><br/></xsl:if><xsl:for-each select="usg | tei:usg"><xsl:if test="position()&gt;1">,</xsl:if><xsl:value-of select="."/></xsl:for-each></xsl:if></td>
+
+                        <td class="tdSense">
+                           <xsl:if test="xr[@type='synonymy']/ref | tei:xr[@type='synonymy']/tei:ref">
+                              <span class="spSynLabel">Syn.:</span>
+                              <xsl:for-each select="xr[@type='synonymy']/ref | tei:xr[@type='synonymy']/tei:ref"><xsl:if test="position()&gt;1">, </xsl:if>
+                                 <xsl:value-of select="."/></xsl:for-each>
+                           </xsl:if>
+                           <xsl:if test="xr[@type='antonymy'] | tei:xr[@type='antonymy']">
+                              <span class="spSynLabel">Ant.:</span>
+                              <xsl:for-each select="xr[@type='antonymy'] | tei:xr[@type='antonymy']"><xsl:if test="position()&gt;1">, </xsl:if>
+                                 <xsl:value-of select="."/></xsl:for-each>
+                           </xsl:if>
+                           <xsl:for-each select="def | tei:def">
+                              <div class="dvDef">
+                                 <xsl:choose>
+                                    <xsl:when test="@xml:lang='de'"><span class="spDefGerm">(<xsl:value-of select="."/>)</span></xsl:when>
+                                    <xsl:otherwise><span class="spDef">(<xsl:value-of select="."/>)</span></xsl:otherwise>
+                                 </xsl:choose>
+                              </div>
+                           </xsl:for-each>
+
+                           <xsl:for-each select="cit[@type='translationEquivalent'] | tei:cit[@type='litTranslationEquivalent'] | tei:cit[@type='translationEquivalent']">
+                              <div class="dvDef">
+                                 <xsl:choose>
+                                    <xsl:when test="@xml:lang='de'">
+                                       <span class="spTransGerm">
+                                          <xsl:value-of select="form/orth | tei:form/tei:orth"/>
+                                          <xsl:if test="@type='litTranslationEquivalent'"> [lit.]</xsl:if>
+                                          <xsl:if test="usg | tei:usg"> (<xsl:value-of select="usg | tei:usg"/>)</xsl:if></span></xsl:when>
+                                    <xsl:otherwise><span class="spTrans">
+                                       <xsl:value-of select="form/orth | tei:form/tei:orth"/>
+                                       <xsl:if test="@subtype='literal'"> [lit.]</xsl:if>
+                                       <xsl:if test="usg | tei:usg"> (<xsl:value-of select="usg | tei:usg"/>)</xsl:if></span></xsl:otherwise>
+                                 </xsl:choose>
+                              </div>
+                           </xsl:for-each>
+                           <xsl:for-each select="entry[form[@type='multiWordUnit']] | tei:entry[tei:form[@type='multiWordUnit']]">
+                              <div class="spMWU">
+                                 <xsl:choose>
+                                    <xsl:when test="@type='example'">
+                                       <xsl:if test="not(fs/f/symbol[@value='released']) and not(tei:fs/tei:f/symbol[@value='released'])"><b style="color:red">Not released: </b></xsl:if>
+                                       <span class="spExample">
+                                          <xsl:value-of select="form/orth | tei:form/tei:orth"/>
+                                          <xsl:for-each select="sense">
+                                             <i class="iTrans">  <xsl:value-of select="cit/quote | tei:cit/tei:quote"/></i>
+                                          </xsl:for-each>
+                                       </span>
+                                    </xsl:when>
+                                    <xsl:when test="@type='multiWordUnit'">
+                                       <span class="spMWU"><xsl:value-of select="form/orth | tei:form/tei:orth"/><i class="iTrans">  <xsl:value-of select="tei/sense/cit/quote | tei:tei/tei:sense/tei:cit/tei:quote"/></i></span></xsl:when>
+                                 </xsl:choose>
+                              </div>
+                           </xsl:for-each>
+
+                           <xsl:for-each select="cit[@type='example'] | tei:cit[@type='example'] | xr/cit[@type='example'] ">
+                              <div class="dvExamples">
+                                 <xsl:choose>
+                                    <xsl:when test="@type='example' and @subtype='proverb'">
+                                       <span class="spProverb"><b>Prov.: </b><xsl:apply-templates select="quote | tei:quote"/><i class="iTrans">  <xsl:value-of select="cit/quote[@xml:lang='en']"/><xsl:value-of select="tei:cit/tei:quote[@xml:lang='en']"/></i></span></xsl:when>
+                                    <xsl:when test="@type='example'">
+                                       <xsl:if test="not(fs/f/symbol[@value='released']) and not(tei:fs/tei:f/tei:symbol[@value='released'])"><b style="color:red">Not released: </b></xsl:if>
+                                       <span class="spExample"><xsl:apply-templates select="quote | tei:quote"/><i class="iTrans">  <xsl:value-of select="cit/quote[@xml:lang='en']"/><xsl:value-of select="tei:cit/tei:quote[@xml:lang='en']"/></i></span></xsl:when>
+                                    <xsl:when test="@type='multiWordUnit'">
+                                       <span class="spMWU"><xsl:value-of select="form/orth"/><xsl:value-of select="tei:form/tei:orth"/><i class="iTrans">  <xsl:value-of select="tei/sense/cit/quote"/></i></span></xsl:when>
+                                 </xsl:choose>
+                              </div>
+                           </xsl:for-each>
+                           <xsl:for-each select="usg">
+                              <div class="dvUsg"><xsl:value-of select="."/></div>
+                           </xsl:for-each>
+                        </td>
+                     </tr>
+                  </xsl:for-each>  <!-- End of senses -->
+
+               </table>
+            </xsl:for-each> <!--END of ENTRY -->
+         </body>
+      </html>
+   </xsl:template>
+
+   <xsl:template match="seg">
+      <xsl:value-of select="substring(@valueDatcat, 2, string-length(@valueDatcat))"/>
+   </xsl:template>
+
+   <xsl:template match="cit[@type='example']/quote/seg">
+      <xsl:choose>
+         <xsl:when test="@corresp=$var1"><span style="color:red"><xsl:apply-templates/></span></xsl:when>
+         <xsl:otherwise><xsl:apply-templates/></xsl:otherwise>
+      </xsl:choose>
+   </xsl:template>
+
+   <xsl:template match="xr | tei:xr">
+      <xsl:apply-templates/><xsl:text> </xsl:text>
+   </xsl:template>
+
+</xsl:stylesheet>
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:math="http://www.w3.org/2005/xpath-functions/math" xmlns:xd="http://www.oxygenxml.com/ns/doc/xsl" xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:_="urn:_" exclude-result-prefixes="xs math xd tei _" version="3.0">
+    <xsl:import href="xml-to-basex-json-xml.xsl"/>
+    <_:output method="json"/>
+</xsl:stylesheet>
+</entryStyle>
+<entryTemplates>//*********************************************************//
+//* ENTRY (lemma) - TEMPLATE ******************************//
+//*********************************************************//
+<entry xmlns="http://www.tei-c.org/ns/1.0" numID="9" name="fa_entry_001" xml:id="">
+   <form type="lemma">
+      <orth xml:lang="zu">-</orth>
+   </form>
+
+   <gramGrp>
+      <gram type="pos">-</gram>
+   </gramGrp>
+
+   <sense>
+      <cit type="translation" xml:lang="en">
+         <quote>-</quote>
+      </cit>
+
+      <cit type="translation" xml:lang="de">
+         <quote>-</quote>
+      </cit>
+   </sense>
+
+</entry>
+
+<entry xmlns="http://www.tei-c.org/ns/1.0" name="fa_noun_001" xml:id="">
+   <form type="lemma">
+      <orth xml:lang="zu">-</orth>
+   </form>
+
+   <gramGrp>
+      <gram type="pos">noun</gram>
+   </gramGrp>
+   
+   <sense>
+      <cit type="translation" xml:lang="en">
+         <quote>-</quote>
+      </cit>
+
+   </sense>
+</entry>
+
+<entry xmlns="http://www.tei-c.org/ns/1.0" name="fa_adjective_001" xml:id="">
+   <form type="lemma">
+      <orth xml:lang="zu">-</orth>
+   </form>
+
+   <gramGrp>
+      <gram type="pos">adjective</gram>
+   </gramGrp>
+   
+   <sense>
+      <cit type="translation" xml:lang="en">
+         <quote>-</quote>
+      </cit>
+
+   </sense>
+</entry>
+
+<entry xmlns="http://www.tei-c.org/ns/1.0" name="fa_lvc_001" xml:id="">
+   <form type="multiWordUnit">
+      <orth xml:lang="zu">-</orth>
+   </form>
+
+   <gramGrp>
+      <gram type="pos">lightVerbConstruction</gram>
+   </gramGrp>
+
+   <sense>
+      <cit type="translation" xml:lang="en">
+         <quote>-</quote>
+      </cit>
+
+   </sense>
+
+</entry>
+
+//*********************************************************//
+//* ENTRY (multiWordUnit) - TEMPLATE **********************//
+//*********************************************************//
+<entry xmlns="http://www.tei-c.org/ns/1.0" numID="9" name="fa_mwu_001" xml:id="">
+   <form type="multiWordUnit">
+      <orth xml:lang="zu">-</orth>
+   </form>
+
+   <sense>
+      <cit type="translation" xml:lang="en">
+         <quote>-</quote>
+      </cit>
+
+   </sense>
+
+</entry>
+
+//*********************************************************//
+//* EXAMPLE - TEMPLATE ************************************//
+//*********************************************************//
+<cit xmlns="http://www.tei-c.org/ns/1.0" name="fa_example_001" xml:id="" type="example">
+   <quote xml:lang="zu">-</quote>
+
+   <cit type="translation" xml:lang="en">
+      <quote>-</quote>
+   </cit>
+
+
+</cit>
+
+<entry xmlns="http://www.tei-c.org/ns/1.0" numID="9" name="farsi_entry_001" xml:id="">
+   <form type="lemma">
+      <orth xml:lang="zu"/>
+   </form>
+
+   <sense>
+      <cit type="translation" xml:lang="en">
+         <quote/></cit></sense>
+         
+</entry>
+
+//******************************************************************//
+//******************************************************************//
+//******************************************************************//
+
+<entry xmlns="http://www.tei-c.org/ns/1.0" numID="9" name="farsi_mwu_001" xml:id="">
+   <form type="multiWordUnit">
+      <orth xml:lang="zu"/>
+   </form>
+
+   <sense>
+      <cit type="translation" xml:lang="en">
+         <quote>-</quote>
+      </cit>
+   </sense>
+</entry>
+</entryTemplates>
+<entryTemplatesNamesXPath>//tei:entry | //tei:cit</entryTemplatesNamesXPath>
+<IDXPath>//tei:form[@type="lemma"]/tei:orth[@xml:lang="zu"] | //tei:cit[@type="example"]/tei:quote[@xml:lang="zu"]  | //tei:form[@type="multiWordUnit"]/tei:orth[@xml:lang="zu"]</IDXPath>
+<IDCount>11</IDCount>
+<indexSplitCharacters/>
+<insertTemplates><doc>
+#adv#   <gramGrp><gram type="pos">adverb</gram></gramGrp>   {26}
+#ad#    <gramGrp><gram type="pos">adjective</gram></gramGrp>   {52}
+#ai#    <gramGrp><gram type="pos">adjective</gram><gram type="subc">invariable</gram></gramGrp>
+#cn#    <gramGrp><gram type="pos">conjunction</gram></gramGrp>
+        <gramGrp><gram type="pos">elative</gram></gramGrp>
+        <gramGrp><gram type="pos">interrogativeAdverb</gram></gramGrp>
+        <gramGrp><gram type="pos">interjection</gram></gramGrp>
+#lv#    <gramGrp><gram type="pos">lightVerbConstruction</gram></gramGrp>
+#n#     <gramGrp><gram type="pos">noun</gram></gramGrp>
+#np#    <gramGrp><gram type="pos">NP</gram></gramGrp>
+#nm#    <gramGrp><gram type="pos">numeral</gram></gramGrp>
+#on#    <gramGrp><gram type="pos">ordNum</gram></gramGrp>
+#pp#    <gramGrp><gram type="pos">personalPronoun</gram></gramGrp>
+        <gramGrp><gram type="pos">pluralNoun</gram></gramGrp>
+#pr#    <gramGrp><gram type="pos">preposition</gram></gramGrp>
+#pn#    <gramGrp><gram type="pos">properNoun</gram></gramGrp>
+#tp#    <gramGrp><gram type="pos">toponym</gram></gramGrp>
+#v#     <gramGrp><gram type="pos">verb</gram></gramGrp>
+
+#ra#    <gramGrp><gram type="arguments">NP + rā</gram></gramGrp>
+#arg#   <gramGrp><gram type="arguments" xml:lang="zu"/></gramGrp>
+        <gramGrp><gram type="usg">only with verbal nouns</gram></gramGrp>
+#mr#    <gram type="morph" xml:lang="zu"/>
+
+#3#     <form type="inflected" ana="#v_pres_sg_p3"><orth xml:lang="zu"/></form>   {82}
+#fm#    <form type="inflected" ana="#n_f"><orth xml:lang="zu"/></form>   {75}
+#af#    <form type="inflected" ana="#adj_f"><orth xml:lang="zu"/></form>   {75}
+#pl#    <form type="inflected" ana="#n_pl"><orth xml:lang="zu"/></form>   {75}
+
+#b#     <bibl>Alavi p.47</bibl>
+
+#vr#    <form type="variant"><orth xml:lang="zu"/></form>   {65}
+
+         <usg type="dom">academic disciplines</usg>
+#an#    <usg type="dom">anatomy</usg>
+#as#    <usg type="dom">astronomy</usg>
+#bi#    <usg type="dom">biology</usg>
+#bt#    <usg type="dom">botany</usg>
+#cl#    <usg type="dom">calendar</usg>
+#ct#    <usg type="dom">city</usg>
+#co#    <usg type="dom">colour</usg>
+        <usg type="dom">country</usg>
+        <usg type="dom">economics</usg>
+        <usg type="dom">engineering</usg>
+#fd#    <usg type="dom">food</usg>
+#ge#    <usg type="dom">geography</usg>
+        <usg type="dom">geology</usg>
+        <usg type="dom">grammar</usg>
+#hs#    <usg type="dom">history</usg>
+#it#    <usg type="dom">IT</usg>
+        <usg type="dom">law</usg>
+        <usg type="dom">linguistics</usg>
+#md#    <usg type="dom">medicine</usg>
+        <usg type="dom">military</usg>
+        <usg type="dom">music</usg>
+        <usg type="dom">nautics</usg>
+#pn#    <usg type="dom">plant</usg>
+        <usg type="dom">physics</usg>
+        <usg type="dom">politics</usg>
+        <usg type="dom">psychology</usg>
+#rl#    <usg type="dom">religion</usg>
+        <usg type="dom">science</usg>
+        <usg type="dom">sound</usg>
+#sp#    <usg type="dom">sports</usg>
+        <usg type="dom">tech</usg>
+#zo#    <usg type="dom">zoology</usg>
+
+        <usg type="reg">informal</usg>
+#arc#   <usg type="time">archaic</usg>
+        <usg type="time">old</usg>
+        <usg type="time">neologism</usg>
+
+#hn#    <usg type="hint">in a building</usg>
+
+        <usg type="val">transitive</usg>
+        <usg type="val">intransitive</usg>
+        <usg type="val">ditransitive</usg>
+        <usg type="val">impersonal</usg>
+        <usg type="constraint">inanimates</usg>
+        
+#tu#    <note type="status">???</note>
+        
+#ct#    <cit type="translation" xml:lang="en"><quote/></cit>   {40}
+#s#     <sense><cit type="translation" xml:lang="en"><quote/></cit><cit type="translation" xml:lang="en"><quote/></cit></sense>
+#df#    <def xml:lang="fa-Arab"> </def>
+#ar#    <etym><lang>Arabic</lang></etym>
+#fr#    <etym><lang>French</lang></etym>
+
+#x#     <ptr type="example" target=""/>   {31}
+        <xr type="cf" xml:lang="zu"/>
+        <xr type="antonym"><ref xml:lang="zu"/></xr>
+        <xr type="source"><ref>H</ref></xr>
+        <xr type="cf"/>
+        <w ana=""/>
+#e#     <entry1/>   {9}
+#mw#multiWordUnit
+ana="#adj_f"
+ana="#adj_pl"
+</doc></insertTemplates>
+<keys> 
+ALT+I=increaseID
+ALT+T=transDictLookUp
+ALT+V=validateEntry
+ 
+CTRL+1=goToEditor1
+CTRL+2=goToEditor2
+CTRL+3=goToEditor3
+CTRL+4=p22Entry
+CTRL+5=exampleFromLine
+CTRL+6=insertTransDictData
+CTRL+B=p2Entry
+CTRL+D=convertDMG2Pers
+CTRL+E=createExampleID
+CTRL+F=goToQuery
+CTRL+F3=browseEntry
+CTRL+F5=insertEndTag
+CTRL+G=transDictLookUp
+CTRL+H=convertPers2DMG
+CTRL+I=createID
+CTRL+L=loadTranslationKeys
+CTRL+N=newEntry
+CTRL+O=deleteCurrRecord
+CTRL+P=toggleKeepData
+CTRL+R=target2CB
+CTRL+S=saveEntry
+CTRL+T=toggleReleased
+CTRL+U=openSenseEditor
+CTRL+W=navigWebTemplateFromEditor
+ 
+F1=prevEntry
+F2=saveEntry,nextEntry
+F3=formatEntry
+//F4=saveEntry,nextEntry
+F4=goToTranscriber
+F5=insertCBInNextEle(quote|orth),formatEntry
+F6=showTextTemplates
+F7=goToQuickQuery
+F8=insertTemplateString
+F9=selectElement
+F11=createExamplePointer
+//F11=idToCB
+F12=switchToNoTagsTabsheet
+//F12=transformActEntry2Editor,replaceStringInEntry(wkp:,),replaceStringInEntry(xmlns:wkp="urn:general",),replaceStringInEntry(,),deleteNamespace(ignoreFirstLine),formatEntry,browseEntry 
+
+</keys>
+<keyTranslations>//translation assignments
+//Don't use wide strings here, make use of character references!
+//xml:lang=zu
+e* = ė //e with dot on top
+
+A = ā
+c = ʕ
+C = č
+D = ż
+E = ẹ
+F = ǧ       //djim
+G = ġ
+H = ḥ
+I = ï
+j = š      //shin
+J = ž      //zhe
+O = ọ     //o + Punkt
+P = ẕ     //z + _
+S = ṣ
+T = ṭ
+V = s̠     //s + _
+vv = s̠
+x = ḫ     //ch
+Z = ẓ
+~ = °
+-- = ˗
+'' = ’
+
+a_ = â
+d_ = ḏ
+h_ = ḫ
+s_ = s̠     //s + _
+t_ = ṯ
+z_ = ẕ
+
+a+ = ã
+' = ’
+
+a# = ậ
+ʕ# = č   //tsche alternative
+e# = ë
+g# = ǧ   //djim alternative
+s# = š   //shin alternative
+y# = ậ
+z# = ž   //zhe alternative
+//
+</keyTranslations>
+<lemmaXPath>//tei:form[@type="lemma"]/tei:orth[@xml:lang="zu"] || //tei:form[@type="multiWordUnit"]/tei:orth[@xml:lang="zu"] || //tei:cit[@type="example"]/tei:quote[@xml:lang="zu"]</lemmaXPath>
+<listBoxFonts>Arial Unicode MS</listBoxFonts>
+<listBoxFontsSize/>
+<mainLangLabel>zu</mainLangLabel>
+<maxUnderscoresInID>3</maxUnderscoresInID>
+<multipleEntriesStyle/>
+<morphTemplates/>
+<pointerTemplates><ptr type="example" target="{target}"/></pointerTemplates>
+<queryTemplate/>
+<queryTemplates>
+
+<queryTemplate label="ft_all">
+   declare namespace tei = 'http://www.tei-c.org/ns/1.0';
+   declare variable $__db__ external;
+   collection($__db__)//tei:entry/.//node()[text() contains text "{subQuery}" using wildcards] | 
+   collection($__db__)//tei:cit[@type='example']/tei:quote[text() contains text "{subQuery}" using wildcards]
+</queryTemplate>
+
+<queryTemplate label="ft_all_complete" type="complete">
+   declare namespace tei = 'http://www.tei-c.org/ns/1.0';
+   declare variable $__db__ external;
+   collection($__db__)//tei:entry/.//node()[text() contains text "{subQuery}" using wildcards] | 
+   collection($__db__)//tei:cit[@type='example']/tei:quote[text() contains text "{subQuery}" using wildcards]
+</queryTemplate>
+
+<queryTemplate label="ft_lem">
+   declare namespace tei = 'http://www.tei-c.org/ns/1.0';
+   declare variable $__db__ external;
+   collection($__db__)//tei:entry/tei:form[@type='lemma']/tei:orth[text() contains text "{subQuery}" using wildcards] |
+   collection($__db__)//tei:entry/tei:form[@type='multiWordUnit']/tei:orth[text() contains text "{subQuery}" using wildcards]
+</queryTemplate>
+
+<queryTemplate label="ft_sid">
+   declare namespace tei = 'http://www.tei-c.org/ns/1.0';
+   declare variable $__db__ external;
+   collection($__db__)//tei:entry[contains(@xml:id,{noSubstQuery})] | 
+   collection($__db__)//tei:teiHeader[contains(@xml:id,{noSubstQuery})] | 
+   collection($__db__)//tei:cit[contains(@xml:id,{noSubstQuery})] 
+</queryTemplate>
+
+<queryTemplate label="ft_pos">
+   declare namespace tei = 'http://www.tei-c.org/ns/1.0';
+   declare variable $__db__ external;
+   collection($__db__)//tei:entry[tei:gramGrp/tei:gram[@type='pos'][{subQuery}]]
+</queryTemplate>
+
+<queryTemplate label="ft_tr">
+   declare namespace tei = 'http://www.tei-c.org/ns/1.0';
+   declare variable $__db__ external;
+   collection($__db__)//tei:entry/tei:sense/tei:cit/tei:quote[text() contains text "{subQuery}" using wildcards]
+</queryTemplate>
+
+<queryTemplate label="ft_ex">
+   declare namespace tei = 'http://www.tei-c.org/ns/1.0';
+   declare variable $__db__ external;
+   collection($__db__)//tei:cit[@type='example']/tei:quote[text() contains text "{subQuery}" using wildcards] |
+   collection($__db__)//tei:cit[@type='example']/tei:cit/tei:quote[text() contains text "{subQuery}" using wildcards]  
+</queryTemplate>
+
+<queryTemplate label="header">
+   declare namespace tei = 'http://www.tei-c.org/ns/1.0';
+   declare variable $__db__ external;
+   collection($__db__)//tei:teiHeader
+</queryTemplate>                                                         
+                                                     
+</queryTemplates>
+<requestContentType>application/xml</requestContentType>
+<requestTransferEncoding/>
+<respString><fs type="change"><f name="who"><symbol value="{who}"/></f><f name="when"><symbol value="{date}"/></f></fs></respString>
+<resultSelector/>
+<schema/>
+<singleNLElements>bibl,colloc,date,def,entry,etym,fs,gen,gram,mood,
+note,orth,p,per,pos,quote,number,sense,subc,text,tns,usg,user</singleNLElements>
+<statusProt>(status)</statusProt>
+<tableName>zu_en_dictionary_clean_2026_10_06a</tableName>
+<tempPath>C:\dicttemp</tempPath>
+<URLtemplate/>
+<urlTemplates/>
+<winKeyboards/>
+<noDashesIndex>true</noDashesIndex>
+<showEditorNoTagsTabsheet>false</showEditorNoTagsTabsheet>
+<sortedDisplay>true</sortedDisplay>
+<focusToEditor>false</focusToEditor>
+<showProfileTabsheet>false</showProfileTabsheet></profile>
